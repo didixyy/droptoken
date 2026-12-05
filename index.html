@@ -812,6 +812,7 @@
         background: var(--accent); flex: none;
       }
       .deals-date { font-size: 13px; color: var(--ink-3); font-family: var(--font-num); font-weight: 600; }
+      .deals-note { font-size: 13.5px; color: var(--ink-2); margin: -4px 0 14px; }
       .deals {
         display: grid;
         grid-template-columns: repeat(auto-fit, minmax(196px, 1fr));
@@ -896,7 +897,7 @@
         <span data-until="2026-12-21">千帆双十二首购 5 折 · <b>12-21 截止</b></span>
         <span data-until="2026-12-31">Gemini 学生免费领取 · <b>12-31 截止</b></span>
         <span>NVIDIA NIM 免费试用额度 · <b>免信用卡</b></span>
-        <span><i class="tk dn">新上</i>小米 MiMo-V2.6 官方价 · <b>Flash 输入 ¥1 / 输出 ¥2</b></span>
+        <span>小米 MiMo-V2.6 官方价 · <b>Flash 输入 ¥1 / 输出 ¥2</b></span>
       </div>
     </div>
     </div>
@@ -916,8 +917,9 @@
       <section class="deals-sec" aria-labelledby="dealsTitle">
         <div class="deals-head">
           <h2 id="dealsTitle">今日好价</h2>
-          <span class="deals-date">2026-12-04 更新</span>
+          <span class="deals-date">2026-12-05 更新</span>
         </div>
+        <p class="deals-note">今日好价按最新限时优惠选品，展示的不一定是该模型全站最低价；最低价以各模型卡的「最值得买 / 绝对最低」为准。</p>
         <div class="deals">
           <a class="deal" href="https://docs.qoder.com/events/december-first-purchase" target="_blank" rel="noopener">
             <span class="deal-top"><span class="deal-vendor">阿里 QODER</span><span class="badge save">首月优惠</span></span>
@@ -931,7 +933,7 @@
             <span class="deal-plan">Token Plan 个人版 Mini</span>
             <span class="deal-price">¥4.9<small>/月</small></span>
             <span class="deal-sub"><s>¥9.9</s></span>
-            <span class="deal-due">12-21 截止</span>
+            <span class="deal-due">双十二 12-21 截止 · Mini ¥4.9 延至 12-31</span>
           </a>
           <a class="deal" href="https://gemini.google/students/" target="_blank" rel="noopener">
             <span class="deal-top"><span class="deal-vendor">GOOGLE · GEMINI</span><span class="badge save">免费 1 年</span></span>
@@ -1828,6 +1830,7 @@
               <p class="take">11 月刚调过一次：四档额度涨了 74%–78%，Pro 从 ¥499 降到 ¥312。</p>
               <div class="io"><span class="io-item"><span class="io-k">输入方式</span><span>文字、图片、音频、视频</span></span><span class="io-item"><span class="io-k">输出方式</span><span>文字、图片、音频、视频</span></span></div>
               <div class="card-foot">
+                <span class="deadline">长期价 · 无截止</span>
                 <span class="verified">✓ 已核实 2026-12-01</span>
                 <a href="https://aliyun.com/benefit/scene/tokenplan" target="_blank" rel="noopener">来源：阿里云官方活动页 ↗</a>
               </div>
@@ -1901,7 +1904,7 @@
             <h2 id="kimiTitle">Kimi</h2>
           </div>
           <div class="grid">
-            <article class="card" data-cats="" data-vendor="Moonshot">
+            <article class="card" data-cats="" data-vendor="Moonshot" data-deadline="2026-12-15">
               <div class="card-top">
                 <div>
                   <div class="plan"><a href="https://www.kimi.com" target="_blank" rel="noopener">Kimi</a></div>
@@ -1924,7 +1927,8 @@
               <p class="take">官方走会员制，API 按量见下表。K2.6 退场中，仅老用户可用。</p>
               <div class="io"><span class="io-item"><span class="io-k">输入方式</span><span>文字、图片、视频</span></span><span class="io-item"><span class="io-k">输出方式</span><span>文字</span></span></div>
               <div class="card-foot">
-                <span class="deadline">长期价 · 无截止</span>
+                <span class="deadline">会员价 · 长期价无截止</span>
+                <span class="deadline" data-deadline-text>腾讯 TokenHub K3.1 Pro 6.5 折至 2026-12-15 12:00</span>
                 <span class="verified">✓ 已核实 2026-12-05</span>
                 <a href="https://www.kimi.com/help/membership/membership-pricing" target="_blank" rel="noopener">来源：Kimi 官方会员页 ↗</a>
               </div>
@@ -1970,6 +1974,12 @@
                 <tr><th>买法</th><th>价格</th><th>口径</th><th>说明</th></tr>
               </thead>
                 <tbody>
+                  <tr class="subgrp"><td colspan="4"><span class="subgrp-name">官方订阅</span></td></tr>
+                  <tr data-href="https://www.kimi.com/help/membership/membership-pricing">
+                  <td class="plat"><span class="ch">订阅</span>Kimi 会员</td>
+                  <td data-l="价格">Plus <span class="p">¥99/月</span>起</td>
+                  <td class="meta" colspan="2"><span class="basis">包月 · 官方会员</span><span class="note">四档 Plus ¥99 / Pro ¥199 / Max ¥699 / Ultra ¥1,399（元/月）；包年 Plus ¥948/年，其余档包年同理约 8 折（2026-11-22 核实）</span><span class="dets"><span class="det"><b>包含</b>Kimi Code（Plus 起含，Go ¥49 不含）</span><span class="det"><b>额度</b>按会员档位给额度，与 Kimi Code 共用月度额度池</span></span></td>
+                </tr>
                   <tr class="subgrp"><td colspan="4"><span class="subgrp-name">Token Plan</span></td></tr>
                   <tr data-href="https://cloud.tencent.com/product/tokenhub">
                   <td class="plat"><span class="ch">包月</span><span class="ch rec">推荐</span>腾讯（含 K3.1 Pro）</td>
@@ -2070,7 +2080,7 @@
                   <tr data-href="https://cloud.tencent.com/document/product/1823/133811">
                   <td class="plat"><span class="ch">云厂商</span>腾讯 TokenHub · GLM-5.4</td>
                   <td data-l="价格">输入 <span class="p">160 积分</span> / 输出 <span class="p">560 积分</span>（刊例）</td>
-                  <td class="meta" colspan="2"><span class="basis">套餐内限时 8 折 · 每 1M tokens · Token Plan 个人版积分抵扣</span><span class="note">套餐内限时 8 折：输入 128 积分（¥6.4）/ 输出 448 积分（¥22.4）/ 缓存命中 32 积分（¥1.6），每 1M tokens；刊例 160 / 560 / 40 积分（¥8 / ¥28 / ¥2）（2026-12-05 核实）</span><span class="dets"><span class="det"><b>缓存</b>刊例 40 积分（¥2）</span><span class="det"><b>夜间</b>官方未公布</span><span class="det"><b>上下文</b>官方未公布</span><span class="det"><b>多模态</b>官方未公布</span></span></td>
+                  <td class="meta" colspan="2"><span class="basis">套餐内限时 8 折（至 2026-12-07）· 每 1M tokens · Token Plan 个人版积分抵扣</span><span class="note">套餐内限时 8 折（至 2026-12-07）：输入 128 积分（¥6.4）/ 输出 448 积分（¥22.4）/ 缓存命中 32 积分（¥1.6），每 1M tokens；刊例 160 / 560 / 40 积分（¥8 / ¥28 / ¥2）（2026-12-05 核实）</span><span class="dets"><span class="det"><b>缓存</b>刊例 40 积分（¥2）</span><span class="det"><b>夜间</b>官方未公布</span><span class="det"><b>上下文</b>官方未公布</span><span class="det"><b>多模态</b>官方未公布</span></span></td>
                 </tr>
                 </tbody>
               </table>
@@ -2152,7 +2162,7 @@
               <a class="lowest" href="https://ark.volcengine.com/region:cn-beijing/docs/agent-plan-personal-universal-promotion" target="_blank" rel="noopener"><span class="low-tag">最值得买</span><span>Token Plan 火山 Agent Plan Small 首两月 <b>¥9.9/月</b>（比目录价便宜 75%）；第 3 个月起 ¥40/月</span></a>
               <dl class="specs">
                 <div class="row spec-price"><dt>价格</dt><dd>Small 首两月 <span class="mono">¥9.9/月</span>，第 3 个月起目录价 ¥40/月（四档 40 / 200 / 500 / 1,000）</dd></div>
-                <div class="row"><dt>权益</dt><dd>额度适用于豆包 Seed 2.1 Pro、豆包 Seed 2.1 Lite、豆包 Seed 2.0 Mini、DeepSeek V4 Pro、DeepSeek V4.1 Flash、GLM-5.3、GLM-5.3 Flash、Kimi K3.1 Pro；Coding Plan 与 Agent Plan 分开售卖，别买错产品</dd></div>
+                <div class="row"><dt>权益</dt><dd>额度适用于豆包 Seed 2.1 Pro、豆包 Seed 2.1 Lite、豆包 Seed 2.0 Mini、DeepSeek V4 Pro、DeepSeek V4.1 Flash、GLM-5.3、GLM-5.3 Flash、GLM-5.4、Kimi K3.1 Pro、Kimi K2.8 Preview；Coding Plan 与 Agent Plan 分开售卖，别买错产品</dd></div>
                 <div class="row"><dt>多模态能力</dt><dd>豆包 Seed 系列多模态，可理解图片与视频</dd></div>
                 <div class="row"><dt>额度</dt><dd>月额度 Small 20,000 / Medium 100,000 / Large 250,000 / Max 500,000 AFP；闲时优惠官方未公布</dd></div>
                 <div class="row"><dt>抵扣系数</dt><dd>套餐内 AFP 抵扣系数限时下调（这是套餐内抵扣系数，不是按量 API 价；系数越小，同样额度用得越多）：DeepSeek-V4.1-Flash <span class="mono">0.75</span>（原 2.5，约 3 折，至 2027-01-31）；Kimi K3.1 Pro <span class="mono">3.5</span>（原 7，5 折，至 2027-01-31）；DeepSeek-V4.1-Flash-Economy <span class="mono">1</span>（原 2，5 折，限时折扣（截止日期官方未公布））；Kimi K2.8 Preview <span class="mono">4.8</span>（原 8，6 折，限时折扣（截止日期官方未公布））；GLM-5.4 <span class="mono">3.6</span>（原 4.5，8 折，至 2026-12-07）；Computer Use Agent 限时 2 折（截止日期官方未公布），<span class="mono">62.5 AFP/CU/小时</span>（原 312.5）。GLM-5.4 与 Kimi K2.8 Preview 为 Agent Plan 模型表新增模型</dd></div>
@@ -2213,7 +2223,7 @@
                   <tr data-href="https://ark.volcengine.com/region:cn-beijing/docs/agent-plan-personal-universal-promotion">
                   <td class="plat"><span class="ch">包月</span><span class="ch rec">推荐</span>Agent Plan</td>
                   <td data-l="价格">Small <span class="p">¥40/月</span>（首两月 ¥9.9，活动至 2027-03-31）</td>
-                  <td class="meta" colspan="2"><span class="basis">包月 · 额度包制</span><span class="note">四档 40 / 200 / 500 / 1,000，第 3 个月起按目录价续；月额度 Small 20,000 / Medium 100,000 / Large 250,000 / Max 500,000 AFP/月；Coding Plan 与 Agent Plan 分开售卖，别买错</span><span class="dets"><span class="det"><b>API 调用</b>不支持程序接口调用（仅工具内经专属 Base URL + API Key 接入）</span><span class="det"><b>多模态</b>官方未公布</span><span class="det"><b>包含</b>豆包 Seed 2.1 Pro / Lite、Seed 2.0 Mini、DeepSeek V4 Pro / Flash、GLM-5.3 / Flash、Kimi K3.1 Pro</span><span class="det"><b>换算</b>官方未公布换算</span></span></td>
+                  <td class="meta" colspan="2"><span class="basis">包月 · 额度包制</span><span class="note">四档 40 / 200 / 500 / 1,000，第 3 个月起按目录价续；月额度 Small 20,000 / Medium 100,000 / Large 250,000 / Max 500,000 AFP/月；Coding Plan 与 Agent Plan 分开售卖，别买错</span><span class="dets"><span class="det"><b>API 调用</b>不支持程序接口调用（仅工具内经专属 Base URL + API Key 接入）</span><span class="det"><b>多模态</b>官方未公布</span><span class="det"><b>包含</b>豆包 Seed 2.1 Pro / Lite、Seed 2.0 Mini、DeepSeek V4 Pro / Flash、GLM-5.3 / Flash、GLM-5.4、Kimi K3.1 Pro、Kimi K2.8 Preview</span><span class="det"><b>换算</b>官方未公布换算</span></span></td>
                 </tr>
                   <tr class="subgrp"><td colspan="4"><span class="subgrp-name">工具内订阅</span></td></tr>
                   <tr data-href="https://trae.ai/pricing">
@@ -2375,7 +2385,7 @@
                   <tr data-href="https://cloud.tencent.com/document/product/1823/133811">
                   <td class="plat"><span class="ch">API</span>GLM-5.4</td>
                   <td data-l="价格">输入 <span class="p">160 积分</span> / 输出 <span class="p">560 积分</span></td>
-                  <td class="meta" colspan="2"><span class="basis">套餐内限时 8 折 · 每 1M tokens · Token Plan 个人版积分抵扣</span><span class="note">套餐内限时 8 折：输入 128 积分（¥6.4）/ 输出 448 积分（¥22.4）/ 缓存命中 32 积分（¥1.6），每 1M tokens；刊例 输入 160 积分（¥8）/ 输出 560 积分（¥28）/ 缓存 40 积分（¥2）（2026-12-05 核实）</span><span class="dets"><span class="det"><b>缓存</b>40 积分（¥2）</span><span class="det"><b>夜间</b>官方未公布</span><span class="det"><b>上下文</b>官方未公布</span><span class="det"><b>多模态</b>官方未公布</span></span></td>
+                  <td class="meta" colspan="2"><span class="basis">套餐内限时 8 折（至 2026-12-07）· 每 1M tokens · Token Plan 个人版积分抵扣</span><span class="note">套餐内限时 8 折（至 2026-12-07）：输入 128 积分（¥6.4）/ 输出 448 积分（¥22.4）/ 缓存命中 32 积分（¥1.6），每 1M tokens；刊例 输入 160 积分（¥8）/ 输出 560 积分（¥28）/ 缓存 40 积分（¥2）（2026-12-05 核实）</span><span class="dets"><span class="det"><b>缓存</b>40 积分（¥2）</span><span class="det"><b>夜间</b>官方未公布</span><span class="det"><b>上下文</b>官方未公布</span><span class="det"><b>多模态</b>官方未公布</span></span></td>
                 </tr>
                 </tbody>
               </table>
@@ -3438,11 +3448,11 @@
                 <div class="row"><dt>多模态能力</dt><dd>取决于所选模型（GPT / Claude / Gemini / Grok）</dd></div>
                 <div class="row"><dt>额度</dt><dd>用量池每周刷新、与 Grok 共用：Plus 为共享用量池基准档、只能用 Grok 模型；Premium 用量为 Plus 的 4 倍（最受欢迎），Super 15 倍、Ultra 50 倍；Premium 起含最新 Grok 模型，第三方模型按 API 价另计、不含在月费里。<a href="#grok">共享池细则与 Grok Bot 见 Grok 区</a></dd></div>
               </dl>
-              <p class="take">新用户只能买 The X Subscription，和 Grok 共用一笔订阅：只用 Grok 买 Plus 就够，要用 Claude / GPT 得从 Premium 起。</p>
+              <p class="take">新用户只能买 The X Subscription，和 Grok 共用一笔订阅：只用 Grok 买 Plus 就够，要用 Claude / GPT 得从 Premium 起。另注意：工具内的 Grok 4.5 (Fast) 与标准 Grok 4.5 是不同档位、不同计价——标准 4.5 输入 $2.00 / 输出 $6.00，Fast 输入 $4.00 / 输出 $18.00（提示 ≥200K 时输出 $18，200K 以内输出 $12；见下方 API 表）。</p>
               <div class="io"><span class="io-item"><span class="io-k">CLI</span><span>支持</span></span></div>
               <div class="card-foot">
                 <span class="deadline">长期价 · 无截止</span>
-                <span class="verified">✓ 已核实 2026-11-23</span>
+                <span class="verified">✓ 已核实 2026-12-03</span>
                 <a href="https://grok.com/pricing" target="_blank" rel="noopener">来源：Grok Build 官方定价页 ↗</a>
               </div>
             </article>
@@ -3458,8 +3468,8 @@
                 <tbody>
                   <tr data-href="https://grok.com/docs/models-and-pricing">
                   <td class="plat"><span class="ch">API</span>Grok 4.5 (Fast)</td>
-                  <td data-l="价格">输出 <span class="p">$18.00</span>（每 1M tokens）</td>
-                  <td class="meta" colspan="2"><span class="basis">按量 · Grok Build 内标价</span><span class="note">输入价官方未公布</span><span class="dets"><span class="det"><b>缓存</b>读取 $1.00</span><span class="det"><b>夜间</b>无夜间折扣</span><span class="det"><b>上下文</b>官方未公布</span><span class="det"><b>多模态</b>官方未公布</span></span></td>
+                  <td data-l="价格">输入 <span class="p">$4.00</span> / 输出 <span class="p">$18.00</span>（每 1M tokens）</td>
+                  <td class="meta" colspan="2"><span class="basis">按量 · Grok Build 内标价</span><span class="note">Fast 档：同一模型更快算力，标准价 2 倍；提示 ≥200K 时输出 $18，200K 以内输出 $12；直接调 xAI API 按 $2/$6</span><span class="dets"><span class="det"><b>缓存</b>读取 $1.00</span><span class="det"><b>夜间</b>无夜间折扣</span><span class="det"><b>上下文</b>官方未公布</span><span class="det"><b>多模态</b>官方未公布</span></span></td>
                 </tr>
                   <tr data-href="https://grok.com/docs/models-and-pricing">
                   <td class="plat"><span class="ch">API</span>Composer 2.5 (Fast)</td>
@@ -3576,8 +3586,8 @@
                 <tr data-href="https://www.ctyun.cn/products/maas">
                   <td class="plat">天翼云 · 星辰 TokenHub</td>
                   <td data-l="买法">Token Plan 包月</td>
-                  <td data-l="代表价">入门约 <span class="p">¥29/月</span></td>
-                  <td data-l="省钱档">官方未公布</td>
+                  <td data-l="代表价">入门 <span class="p">¥29/月起</span></td>
+                  <td data-l="省钱档">官方未公布（个人版公开折扣信息较少）</td>
                   <td data-l="注意">偏政企渠道，个人版公开信息较少，价格以官网为准</td>
                 </tr>
                 <tr data-href="https://aws.amazon.com/bedrock/pricing/">
@@ -3669,7 +3679,7 @@
 
       <footer>
         <p>只收官方订阅、官方地区价、官方 API 和云厂商官方渠道；不收接码、成品号、合租账号和中转 API。每条价格标了来源和核对日期。</p>
-        <p>价格最近核对 2026-12-04，地区价本站自采于 2026-11-22；下单前以官方结账页为准。</p>
+        <p>价格最近核对 2026-12-05，地区价本站自采于 2026-11-22；下单前以官方结账页为准。</p>
         <p>DropToken · droptoken — 大模型订阅优惠与 Token Plan 价格收集</p>
       </footer>
     </div>

@@ -836,8 +836,8 @@
       @keyframes dealIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
       .deal:hover { border-color: var(--accent); transform: translateY(-2px); }
       .deal:active { transform: scale(.985); }
-      .deal-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-      .deal-vendor { font-size: 12.5px; font-weight: 700; color: var(--ink-3); letter-spacing: .05em; min-width: 0; line-height: 1.35; }
+      .deal-top { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+      .deal-vendor { font-size: 12.5px; font-weight: 700; color: var(--ink-3); letter-spacing: .05em; min-width: 0; line-height: 1.35; white-space: nowrap; }
       .deal-top .badge { flex: none; white-space: nowrap; }
       .deal-region { font-size: 12px; font-weight: 600; color: var(--ink-3); }
       .deal-plan { font-size: 16.5px; font-weight: 900; line-height: 1.3; }
@@ -926,14 +926,14 @@
             <span class="deal-plan">12 月首购 · Lite / Pro 首月价</span>
             <span class="deal-price">$4.9<small>首月起</small></span>
             <span class="deal-sub">Lite 首月 $4.9 <s>$10</s> · Pro 首月 $9.9 <s>$20</s></span>
-            <span class="deal-due">限时首购 · 名额有限</span>
+            <span class="deal-due">限时首购 · 名额有限 · 结束时间待官方公布</span>
           </a>
           <a class="deal" href="https://cloud.baidu.com/product/codingplan.html" target="_blank" rel="noopener">
             <span class="deal-top"><span class="deal-vendor">百度千帆</span><span class="badge save">首购 5 折</span></span>
             <span class="deal-plan">Token Plan 个人版 Mini</span>
             <span class="deal-price">¥4.9<small>/月</small></span>
             <span class="deal-sub"><s>¥9.9</s></span>
-            <span class="deal-due">双十二 12-21 截止 · Mini ¥4.9 延至 12-31</span>
+            <span class="deal-due">双十二 12-21 截止，之后 Mini 仍是 ¥4.9 · 延至 12-31</span>
           </a>
           <a class="deal" href="https://gemini.google/students/" target="_blank" rel="noopener">
             <span class="deal-top"><span class="deal-vendor">GOOGLE · GEMINI</span><span class="badge save">免费 1 年</span></span>
@@ -1214,7 +1214,7 @@
                 <span class="price-now">$20<small>/月</small></span>
                 <span class="price-basis flat">Pro 官网价 · 月付 · 年付 $200（折算 $17/月）</span>
               </div>
-              <div class="models"><span class="models-label">常用款</span><a class="mpill" href="https://claude.ai" target="_blank" rel="noopener">Fable 5.2 <em>当前旗舰</em></a><a class="mpill" href="https://claude.ai" target="_blank" rel="noopener">Sonnet 5.5 <em>主力</em></a><a class="mpill" href="https://claude.ai" target="_blank" rel="noopener">Opus 5.5 <em>旗舰</em></a><a class="mpill" href="https://claude.ai" target="_blank" rel="noopener">Haiku 5.5 <em>轻量</em></a></div>
+              <div class="models"><span class="models-label">常用款</span><a class="mpill" href="https://claude.ai" target="_blank" rel="noopener">Fable 5.2 <em>当前旗舰</em></a><a class="mpill" href="https://claude.ai" target="_blank" rel="noopener">Sonnet 5.5 <em>主力</em></a><a class="mpill" href="https://claude.ai" target="_blank" rel="noopener">Opus 5.5 <em>日常主力</em></a><a class="mpill" href="https://claude.ai" target="_blank" rel="noopener">Haiku 5.5 <em>轻量</em></a></div>
               <a class="lowest" href="https://claude.ai/pricing" target="_blank" rel="noopener"><span class="low-tag">最值得买</span><span>官方订阅 Pro 年付 $200 一次付清（折算 <b>$17/月 ≈ ¥114</b>，比月付一年省 $40、约 17%）；这也是全渠道最低，比巴基斯坦 iOS 地区价 ¥118.93/月还低</span></a>
               <dl class="specs">
                 <div class="row spec-price"><dt>价格</dt><dd>年付 <span class="mono">$200</span> 一次付清（折算 $17/月），到期按 $200/年续；月付 $20/月；Max（$100）、Ultra（$200）只有月付，无年付折扣</dd></div>
@@ -1254,7 +1254,7 @@
                   <tr data-href="https://platform.claude.com/docs/en/about-claude/pricing">
                   <td class="plat"><span class="ch">API</span>Opus 5.5</td>
                   <td data-l="价格">输入 <span class="p">$4.00</span> / 输出 <span class="p">$20.00</span></td>
-                  <td class="meta" colspan="2"><span class="basis">按量 · 每 1M tokens</span><span class="dets"><span class="det"><b>缓存</b>读取 $0.20</span><span class="det"><b>批量价</b>半价</span><span class="det"><b>夜间</b>无夜间折扣</span><span class="det"><b>上下文</b>1M tokens</span><span class="det"><b>多模态</b>输入文字 + 图片，输出文字</span></span></td>
+                  <td class="meta" colspan="2"><span class="basis">按量 · 每 1M tokens</span><span class="note">官方推荐的日常首选</span><span class="dets"><span class="det"><b>缓存</b>读取 $0.20</span><span class="det"><b>批量价</b>半价</span><span class="det"><b>夜间</b>无夜间折扣</span><span class="det"><b>上下文</b>1M tokens</span><span class="det"><b>多模态</b>输入文字 + 图片，输出文字</span></span></td>
                 </tr>
                   <tr data-href="https://platform.claude.com/docs/en/about-claude/pricing">
                   <td class="plat"><span class="ch">API</span>Haiku 5.5</td>
@@ -1305,15 +1305,16 @@
                   <td data-l="价格">巴基斯坦 Rs 4,900 ≈ <span class="p">¥118.93</span></td>
                   <td class="meta" colspan="2"><span class="basis">iOS Store · 当地价续费</span><span class="note">比美国价 <b>便宜 11%</b>（美国 $20 ≈ ¥134.26）</span><span class="dets"><span class="det"><b>API 调用</b>不支持（订阅不含 API credits，API 另开 Console 按量）</span><span class="det"><b>多模态</b>可理解图片与文档（PDF），不生成图片与音频</span><span class="det"><b>包含</b>Claude Code（与官网 Pro 相同）</span><span class="det"><b>续费</b>按当地价 Rs 4,900/月续费</span><span class="det"><b>限制</b>需当地 Apple ID 与付款方式</span></span></td>
                 </tr>
-                  <tr data-href="https://claude.ai/pricing">
-                  <td class="plat"><span class="ch region">官网直购</span>Max</td>
-                  <td data-l="价格">官网直购 <span class="p">$100 ≈ ¥671.31</span></td>
-                  <td class="meta" colspan="2"><span class="basis">官网直购 · 全球同价</span><span class="note">官网直购比所有 iOS 地区价都便宜；iOS 渠道最低是印度尼西亚 Rp 1,999,000 ≈ <b>¥733.43</b>（美国 iOS $124.99 ≈ ¥839.07）</span><span class="dets"><span class="det"><b>API 调用</b>含每月 $100 API credits</span><span class="det"><b>多模态</b>可理解图片与文档（PDF），不生成图片与音频</span><span class="det"><b>包含</b>Claude Code</span><span class="det"><b>续费</b>按 $100/月续费（全球同价）</span><span class="det"><b>限制</b>官网直购，无地区门槛</span></span></td>
-                </tr>
                   <tr data-href="https://apps.apple.com/pk/app/claude-by-anthropic/id6473753684">
                   <td class="plat"><span class="ch region">地区价</span>Ultra</td>
                   <td data-l="价格">巴基斯坦 Rs 69,900 ≈ <span class="p">¥1,696.60</span></td>
                   <td class="meta" colspan="2"><span class="basis">iOS Store · 当地价续费</span><span class="note"><b>比官方价贵</b>（美国官网 $200 ≈ ¥1,342.62）；iOS 渠道最低，官网直购更便宜</span><span class="dets"><span class="det"><b>API 调用</b>含每月 $200 API credits</span><span class="det"><b>多模态</b>可理解图片与文档（PDF），不生成图片与音频</span><span class="det"><b>包含</b>Claude Code（与官网 Ultra 相同）</span><span class="det"><b>续费</b>按当地价 Rs 69,900/月续费</span><span class="det"><b>限制</b>需当地 Apple ID 与付款方式</span></span></td>
+                </tr>
+                  <tr class="subgrp"><td colspan="4"><span class="subgrp-name">官网直购</span><span class="subgrp-note">官网直购、非地区价，全球同价</span></td></tr>
+                  <tr data-href="https://claude.ai/pricing">
+                  <td class="plat"><span class="ch region">官网直购</span>Max</td>
+                  <td data-l="价格">官网直购 <span class="p">$100 ≈ ¥671.31</span></td>
+                  <td class="meta" colspan="2"><span class="basis">官网直购 · 全球同价</span><span class="note">官网直购比所有 iOS 地区价都便宜；iOS 渠道最低是印度尼西亚 Rp 1,999,000 ≈ <b>¥733.43</b>（美国 iOS $124.99 ≈ ¥839.07）</span><span class="dets"><span class="det"><b>API 调用</b>含每月 $100 API credits</span><span class="det"><b>多模态</b>可理解图片与文档（PDF），不生成图片与音频</span><span class="det"><b>包含</b>Claude Code</span><span class="det"><b>续费</b>按 $100/月续费（全球同价）</span><span class="det"><b>限制</b>官网直购，无地区门槛</span></span></td>
                 </tr>
                   <tr class="subgrp"><td colspan="4"><span class="subgrp-name">工具内订阅</span></td></tr>
                   <tr data-href="https://opencode.ai/docs/console/go">
@@ -1391,7 +1392,7 @@
               <div class="models"><span class="models-label">常用款</span><a class="mpill" href="https://gemini.google.com" target="_blank" rel="noopener">Gemini 4 Carbon <em>旗舰</em></a><a class="mpill" href="https://gemini.google.com" target="_blank" rel="noopener">Gemini 4 Neon <em>中档</em></a><a class="mpill" href="https://gemini.google.com" target="_blank" rel="noopener">Gemini 3.1 Pro</a><a class="mpill" href="https://gemini.google.com" target="_blank" rel="noopener">Gemini 3.5 Flash <em>快速</em></a><a class="mpill" href="https://gemini.google.com" target="_blank" rel="noopener">Gemini 3.1 Flash-Lite <em>轻量</em></a></div>
               <div class="lowest-stack"><a class="lowest" href="https://gemini.google/subscriptions/" target="_blank" rel="noopener"><span class="low-tag">最值得买</span><span>官方订阅 AI Pro <b>$19.99/月</b>；学生经 SheerID 验证可免费领 12 个月（$0）。AI Plus $4.99 只含 Gemini 4 Hydrogen，不含 Neon（需 AI Pro）与 Carbon（需 AI Ultra）</span></a><a class="lowest" href="https://gemini.google/bo/subscriptions/" target="_blank" rel="noopener"><span class="low-tag abs">绝对最低</span><span>地区价 AI Pro：玻利维亚官网 BOB 139.99 ≈ <b>¥79.98/月</b>，比官方价便宜约 40%</span></a></div>
               <dl class="specs">
-                <div class="row spec-price"><dt>价格</dt><dd>学生免费 12 个月（原价 AI Pro <span class="mono">$19.99/月</span>）；免费期满自动续费：美国 AI Pro $19.99/月、美国以外 AI Plus $4.99/月；领取资格：在校大学生经 <b>SheerID</b> 验证，注册时要绑支付方式（<a href="https://gemini.google/students/" target="_blank" rel="noopener">学生领取页 ↗</a>）</dd></div>
+                <div class="row spec-price"><dt>价格</dt><dd>美国学生免费 12 个月 AI Pro，期满自动续费 $19.99/月；美国以外学生免费 12 个月 AI Plus，期满自动续费 $4.99/月；领取资格：在校大学生经 <b>SheerID</b> 验证，注册时要绑支付方式（<a href="https://gemini.google/students/" target="_blank" rel="noopener">学生领取页 ↗</a>）</dd></div>
                 <div class="row"><dt>权益</dt><dd>权益与付费版一致</dd></div>
                 <div class="row"><dt>多模态能力</dt><dd>原生多模态，可理解图片、音频与视频，可生成图片</dd></div>
                 <div class="row"><dt>额度</dt><dd>美国 AI Pro 为免费版 <b>4 倍</b>用量；美国以外 AI Plus 为 <b>2 倍</b>用量（官方按倍数计，无固定次数）</dd></div>
@@ -1539,7 +1540,7 @@
               </div>
               <div class="price-row">
                 <span class="price-now">$30<small>/月</small></span>
-                <span class="price-basis">月付 · 年付折算 $25/月</span>
+                <span class="price-basis">Premium 月付 · 年付折算 $25/月（徽章的年付省 $60 是 Premium 档；下方「最值得买」的 Plus 年付 $80 是另一档）</span>
               </div>
               <div class="models"><span class="models-label">常用款</span><a class="mpill" href="https://grok.com" target="_blank" rel="noopener">Grok 4.7</a><a class="mpill" href="https://grok.com" target="_blank" rel="noopener">Grok 4.3</a><a class="mpill" href="https://grok.com" target="_blank" rel="noopener">Grok 4.20-0309 Reasoning</a></div>
               <a class="lowest" href="https://x.ai/pricing" target="_blank" rel="noopener"><span class="low-tag">最值得买</span><span>官方订阅 Plus 年付 $80（折算 <b>$7/月</b>，比月付便宜约 17%）；免费版 <b>$0</b> 也能用，用量受限</span></a>
@@ -1737,7 +1738,7 @@
                   <tr data-href="https://cloud.tencent.com/product/tokenhub">
                   <td class="plat"><span class="ch">云厂商</span>腾讯 TokenHub</td>
                   <td data-l="价格">V4-Flash <span class="p">¥1 / ¥2</span>；V4-Pro <span class="p">¥12 / ¥24</span></td>
-                  <td class="meta" colspan="2"><span class="basis">按量</span><span class="note">输入 / 输出；另有 TokenHub 按量 5 折活动到 2026-12-31；套餐内限时（输入 / 输出 / 缓存命中，每 1M tokens，2026-12-05 核实）：V4.1 Flash 空闲 3 折 6 / 24 / 0.12 积分（¥0.3 / ¥1.2 / ¥0.006）、高峰 3 折 12 / 48 / 0.24 积分（¥0.6 / ¥2.4 / ¥0.012）；V4-Pro 高峰 3.5 折 63 / 189 / 2.1 积分（¥3.15 / ¥9.45 / ¥0.105）、空闲 7 折 63 / 189 / 2.1 积分</span><span class="dets"><span class="det"><b>缓存</b>官方未公布</span><span class="det"><b>夜间</b>官方未公布</span><span class="det"><b>上下文</b>官方未公布</span><span class="det"><b>多模态</b>官方未公布</span></span></td>
+                  <td class="meta" colspan="2"><span class="basis">按量</span><span class="note">输入 / 输出；另有 TokenHub 按量 5 折活动到 2026-12-31；套餐内限时（输入 / 输出 / 缓存命中，每 1M tokens，2026-12-05 核实）：V4.1 Flash 空闲 3 折 6 / 24 / 0.12 积分（¥0.3 / ¥1.2 / ¥0.006）、高峰 3 折 12 / 48 / 0.24 积分（¥0.6 / ¥2.4 / ¥0.012）；V4-Pro 高峰 3.5 折 63 / 189 / 2.1 积分（¥3.15 / ¥9.45 / ¥0.105）、空闲 7 折 63 / 189 / 2.1 积分；刊例价（输入 / 输出 / 缓存命中，每 1M tokens）：V4-Pro 高峰 180 / 540 / 6 积分、空闲 90 / 270 / 3 积分；V4.1-Flash 高峰 40 / 160 / 0.8 积分、空闲 20 / 80 / 0.4 积分</span><span class="dets"><span class="det"><b>缓存</b>官方未公布</span><span class="det"><b>夜间</b>官方未公布</span><span class="det"><b>上下文</b>官方未公布</span><span class="det"><b>多模态</b>官方未公布</span></span></td>
                 </tr>
                   <tr data-href="https://aws.amazon.com/bedrock/pricing/">
                   <td class="plat"><span class="ch">云厂商</span>AWS Bedrock · v3.2</td>
@@ -2047,6 +2048,7 @@
               <div class="io"><span class="io-item"><span class="io-k">输入方式</span><span>文字、图片</span></span><span class="io-item"><span class="io-k">输出方式</span><span>文字</span></span></div>
               <div class="card-foot">
                 <span class="deadline" data-deadline-text>抵扣 5 折截止 2026-12-24</span>
+                <span class="deadline">腾讯 TokenHub GLM-5.4 套餐内 8 折至 2026-12-07 · 明日到期</span>
                 <span class="verified">✓ 已核实 2026-12-05</span>
                 <a href="https://bigmodel.cn/glm-coding" target="_blank" rel="noopener">来源：智谱 GLM Coding Plan 官方页 ↗</a>
                 <a href="https://docs.z.ai/devpack/overview" target="_blank" rel="noopener">来源：智谱官方文档（Coding Plan 抵扣系数）↗</a>
@@ -2080,7 +2082,7 @@
                   <tr data-href="https://cloud.tencent.com/document/product/1823/133811">
                   <td class="plat"><span class="ch">云厂商</span>腾讯 TokenHub · GLM-5.4</td>
                   <td data-l="价格">输入 <span class="p">160 积分</span> / 输出 <span class="p">560 积分</span>（刊例）</td>
-                  <td class="meta" colspan="2"><span class="basis">套餐内限时 8 折（至 2026-12-07）· 每 1M tokens · Token Plan 个人版积分抵扣</span><span class="note">套餐内限时 8 折（至 2026-12-07）：输入 128 积分（¥6.4）/ 输出 448 积分（¥22.4）/ 缓存命中 32 积分（¥1.6），每 1M tokens；刊例 160 / 560 / 40 积分（¥8 / ¥28 / ¥2）（2026-12-05 核实）</span><span class="dets"><span class="det"><b>缓存</b>刊例 40 积分（¥2）</span><span class="det"><b>夜间</b>官方未公布</span><span class="det"><b>上下文</b>官方未公布</span><span class="det"><b>多模态</b>官方未公布</span></span></td>
+                  <td class="meta" colspan="2"><span class="basis">套餐内限时 8 折（至 2026-12-07，明日到期）· 每 1M tokens · Token Plan 个人版积分抵扣</span><span class="note">套餐内限时 8 折（至 2026-12-07）：输入 128 积分（¥6.4）/ 输出 448 积分（¥22.4）/ 缓存命中 32 积分（¥1.6），每 1M tokens；刊例 160 / 560 / 40 积分（¥8 / ¥28 / ¥2）（2026-12-05 核实）</span><span class="dets"><span class="det"><b>缓存</b>刊例 40 积分（¥2）</span><span class="det"><b>夜间</b>官方未公布</span><span class="det"><b>上下文</b>官方未公布</span><span class="det"><b>多模态</b>官方未公布</span></span></td>
                 </tr>
                 </tbody>
               </table>
@@ -2165,14 +2167,14 @@
                 <div class="row"><dt>权益</dt><dd>额度适用于豆包 Seed 2.1 Pro、豆包 Seed 2.1 Lite、豆包 Seed 2.0 Mini、DeepSeek V4 Pro、DeepSeek V4.1 Flash、GLM-5.3、GLM-5.3 Flash、GLM-5.4、Kimi K3.1 Pro、Kimi K2.8 Preview；Coding Plan 与 Agent Plan 分开售卖，别买错产品</dd></div>
                 <div class="row"><dt>多模态能力</dt><dd>豆包 Seed 系列多模态，可理解图片与视频</dd></div>
                 <div class="row"><dt>额度</dt><dd>月额度 Small 20,000 / Medium 100,000 / Large 250,000 / Max 500,000 AFP；闲时优惠官方未公布</dd></div>
-                <div class="row"><dt>抵扣系数</dt><dd>套餐内 AFP 抵扣系数限时下调（这是套餐内抵扣系数，不是按量 API 价；系数越小，同样额度用得越多）：DeepSeek-V4.1-Flash <span class="mono">0.75</span>（原 2.5，约 3 折，至 2027-01-31）；Kimi K3.1 Pro <span class="mono">3.5</span>（原 7，5 折，至 2027-01-31）；DeepSeek-V4.1-Flash-Economy <span class="mono">1</span>（原 2，5 折，限时折扣（截止日期官方未公布））；Kimi K2.8 Preview <span class="mono">4.8</span>（原 8，6 折，限时折扣（截止日期官方未公布））；GLM-5.4 <span class="mono">3.6</span>（原 4.5，8 折，至 2026-12-07）；Computer Use Agent 限时 2 折（截止日期官方未公布），<span class="mono">62.5 AFP/CU/小时</span>（原 312.5）。GLM-5.4 与 Kimi K2.8 Preview 为 Agent Plan 模型表新增模型</dd></div>
+                <div class="row"><dt>抵扣系数</dt><dd>套餐内 AFP 抵扣系数限时下调（这是套餐内抵扣系数，不是按量 API 价；系数越小，同样额度用得越多）：DeepSeek-V4.1-Flash <span class="mono">0.75</span>（原 2.5，约 3 折，至 2027-01-31）；Kimi K3.1 Pro <span class="mono">3.5</span>（原 7，5 折，至 2027-01-31）；DeepSeek-V4.1-Flash-Economy <span class="mono">1</span>（原 2，5 折，优惠（截止日期官方未公布））；Kimi K2.8 Preview <span class="mono">4.8</span>（原 8，6 折，优惠（截止日期官方未公布））；GLM-5.4 <span class="mono">3.6</span>（原 4.5，8 折，至 2026-12-07）；Computer Use Agent 2 折优惠（截止日期官方未公布），<span class="mono">62.5 AFP/CU/小时</span>（原 312.5）。GLM-5.4 与 Kimi K2.8 Preview 为 Agent Plan 模型表新增模型</dd></div>
                                 <div class="row"><dt>上下文长度</dt><dd>1M tokens（Seed 2.1 Pro）</dd></div>
               </dl>
               <p class="take">火山现在入门看 Agent Plan；Coding Plan 的首购活动已经结束。</p>
               <div class="io"><span class="io-item"><span class="io-k">输入方式</span><span>文字、图片、视频</span></span><span class="io-item"><span class="io-k">输出方式</span><span>文字</span></span></div>
               <div class="card-foot">
                 <span class="deadline" data-deadline-text>首两月价活动至 2027-03-31</span>
-                <span class="deadline">GLM-5.4 抵扣 8 折至 2026-12-07</span>
+                <span class="deadline">GLM-5.4 抵扣 8 折至 2026-12-07 · 明日到期</span>
                 <span class="verified">✓ 已核实 2026-11-27</span>
                 <a href="https://ark.volcengine.com/region:cn-beijing/docs/agent-plan-personal-universal-promotion" target="_blank" rel="noopener">来源：火山方舟官方活动文档 ↗</a>
                 <a href="https://ark.volcengine.com/docs/agent-plan-personal-afp-credits-billing-rules" target="_blank" rel="noopener">来源：火山方舟官方《套餐内 AFP 抵扣规则》（2026-11-26 更新）↗</a>
@@ -2266,7 +2268,7 @@
               <div class="io"><span class="io-item"><span class="io-k">输入方式</span><span>文字、图片</span></span><span class="io-item"><span class="io-k">输出方式</span><span>文字、图片</span></span></div>
               <div class="card-foot">
                 <span class="deadline">双十二新老用户专享：首购 5 折至 2026-12-21 23:59</span>
-                <span class="deadline">ERNIE-5.5-Flash-Preview 活动价截止 2026-12-07 23:59</span>
+                <span class="deadline">ERNIE-5.5-Flash-Preview 活动价截止 2026-12-07 23:59 · 明日到期</span>
                 <span class="verified">✓ 已核实 2026-12-04</span>
                 <a href="https://cloud.baidu.com/doc/qianfan/s/Dmrabu8b6" target="_blank" rel="noopener">来源：百度智能云千帆官方文档 ↗</a>
               </div>
@@ -2289,7 +2291,7 @@
                   <tr data-href="https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya">
                   <td class="plat"><span class="ch">API</span>ERNIE-5.5-Flash-Preview</td>
                   <td data-l="价格">输入 <span class="p">¥1</span>（高峰）/ <span class="p">¥0.5</span>（空闲）（每 1M tokens）</td>
-                  <td class="meta" colspan="2"><span class="basis">按量 · 峰谷计价 · 活动价</span><span class="note">输出价官方未公布</span><span class="dets"><span class="det"><b>缓存</b>高峰 ¥0.10 / 空闲 ¥0.05</span><span class="det"><b>闲时折扣</b>空闲时段 22:00–次日 8:00 为高峰 5 折</span><span class="det"><b>活动截止</b>2026-12-07 23:59（日间 5 折、夜间 2.5 折）</span><span class="det"><b>上下文</b>1M tokens</span><span class="det"><b>多模态</b>输入文字、输出文字（模态字段官方未单独公布）</span></span></td>
+                  <td class="meta" colspan="2"><span class="basis">按量 · 峰谷计价 · 活动价</span><span class="note">输出价官方未公布</span><span class="dets"><span class="det"><b>缓存</b>高峰 ¥0.10 / 空闲 ¥0.05</span><span class="det"><b>闲时折扣</b>空闲时段 22:00–次日 8:00 为高峰 5 折</span><span class="det"><b>活动截止</b>2026-12-07 23:59（日间 5 折、夜间 2.5 折），明日到期</span><span class="det"><b>上下文</b>1M tokens</span><span class="det"><b>多模态</b>输入文字、输出文字（模态字段官方未单独公布）</span></span></td>
                 </tr>
                   <tr data-href="https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya">
                   <td class="plat"><span class="ch">API</span>ERNIE-Light-DT-1.0</td>
@@ -2385,7 +2387,7 @@
                   <tr data-href="https://cloud.tencent.com/document/product/1823/133811">
                   <td class="plat"><span class="ch">API</span>GLM-5.4</td>
                   <td data-l="价格">输入 <span class="p">160 积分</span> / 输出 <span class="p">560 积分</span></td>
-                  <td class="meta" colspan="2"><span class="basis">套餐内限时 8 折（至 2026-12-07）· 每 1M tokens · Token Plan 个人版积分抵扣</span><span class="note">套餐内限时 8 折（至 2026-12-07）：输入 128 积分（¥6.4）/ 输出 448 积分（¥22.4）/ 缓存命中 32 积分（¥1.6），每 1M tokens；刊例 输入 160 积分（¥8）/ 输出 560 积分（¥28）/ 缓存 40 积分（¥2）（2026-12-05 核实）</span><span class="dets"><span class="det"><b>缓存</b>40 积分（¥2）</span><span class="det"><b>夜间</b>官方未公布</span><span class="det"><b>上下文</b>官方未公布</span><span class="det"><b>多模态</b>官方未公布</span></span></td>
+                  <td class="meta" colspan="2"><span class="basis">套餐内限时 8 折（至 2026-12-07，明日到期）· 每 1M tokens · Token Plan 个人版积分抵扣</span><span class="note">套餐内限时 8 折（至 2026-12-07）：输入 128 积分（¥6.4）/ 输出 448 积分（¥22.4）/ 缓存命中 32 积分（¥1.6），每 1M tokens；刊例 输入 160 积分（¥8）/ 输出 560 积分（¥28）/ 缓存 40 积分（¥2）（2026-12-05 核实）</span><span class="dets"><span class="det"><b>缓存</b>40 积分（¥2）</span><span class="det"><b>夜间</b>官方未公布</span><span class="det"><b>上下文</b>官方未公布</span><span class="det"><b>多模态</b>官方未公布</span></span></td>
                 </tr>
                 </tbody>
               </table>
@@ -3448,7 +3450,7 @@
                 <div class="row"><dt>多模态能力</dt><dd>取决于所选模型（GPT / Claude / Gemini / Grok）</dd></div>
                 <div class="row"><dt>额度</dt><dd>用量池每周刷新、与 Grok 共用：Plus 为共享用量池基准档、只能用 Grok 模型；Premium 用量为 Plus 的 4 倍（最受欢迎），Super 15 倍、Ultra 50 倍；Premium 起含最新 Grok 模型，第三方模型按 API 价另计、不含在月费里。<a href="#grok">共享池细则与 Grok Bot 见 Grok 区</a></dd></div>
               </dl>
-              <p class="take">新用户只能买 The X Subscription，和 Grok 共用一笔订阅：只用 Grok 买 Plus 就够，要用 Claude / GPT 得从 Premium 起。另注意：工具内的 Grok 4.5 (Fast) 与标准 Grok 4.5 是不同档位、不同计价——标准 4.5 输入 $2.00 / 输出 $6.00，Fast 输入 $4.00 / 输出 $18.00（提示 ≥200K 时输出 $18，200K 以内输出 $12；见下方 API 表）。</p>
+              <p class="take">新用户只能买 The X Subscription，和 Grok 共用一笔订阅：只用 Grok 买 Plus 就够，要用 Claude / GPT 得从 Premium 起。另注意：工具内的 Grok 4.5 (Fast) 与标准 Grok 4.5 是不同档位、不同计价——标准 4.5 输入 $2.00 / 输出 $6.00，Fast 输入 $4.00 / 输出 $12.00（200K 以内输出 $12，提示 ≥200K 时输出 $18；见下方 API 表）。</p>
               <div class="io"><span class="io-item"><span class="io-k">CLI</span><span>支持</span></span></div>
               <div class="card-foot">
                 <span class="deadline">长期价 · 无截止</span>
@@ -3468,7 +3470,7 @@
                 <tbody>
                   <tr data-href="https://grok.com/docs/models-and-pricing">
                   <td class="plat"><span class="ch">API</span>Grok 4.5 (Fast)</td>
-                  <td data-l="价格">输入 <span class="p">$4.00</span> / 输出 <span class="p">$18.00</span>（每 1M tokens）</td>
+                  <td data-l="价格">输入 <span class="p">$4.00</span> / 输出 <span class="p">$12.00</span>（每 1M tokens）</td>
                   <td class="meta" colspan="2"><span class="basis">按量 · Grok Build 内标价</span><span class="note">Fast 档：同一模型更快算力，标准价 2 倍；提示 ≥200K 时输出 $18，200K 以内输出 $12；直接调 xAI API 按 $2/$6</span><span class="dets"><span class="det"><b>缓存</b>读取 $1.00</span><span class="det"><b>夜间</b>无夜间折扣</span><span class="det"><b>上下文</b>官方未公布</span><span class="det"><b>多模态</b>官方未公布</span></span></td>
                 </tr>
                   <tr data-href="https://grok.com/docs/models-and-pricing">
@@ -3523,7 +3525,7 @@
               <a class="lowest" href="https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products" target="_blank" rel="noopener"><span class="low-tag">办公套餐</span><span>这是 Office 办公套餐（含 Copilot），<b>非纯模型订阅</b>；不计入任何模型的最低价</span></a>
               <div class="models"><span class="models-label">包含应用</span><span class="mpill">Word</span><span class="mpill">Excel</span><span class="mpill">PowerPoint</span><span class="mpill">Outlook</span><span class="mpill">Copilot</span></div>
               <dl class="specs">
-                <div class="row spec-price"><dt>价格</dt><dd>Personal 首月 <span class="mono">$6.99</span>（原 $9.99）、首年 $69.99（原 $99.99）；Premium 首月 $13.99（原 $19.99）、首年 $139.99（原 $199.99）；仅新订阅用户首个计费周期 7 折，首期后按原价自动续费</dd></div>
+                <div class="row spec-price"><dt>价格</dt><dd>Personal 首月 <span class="mono">$6.99</span>（原 $9.99，月付档）、首年 $69.99（原 $99.99，年付档）；Premium 首月 $13.99（原 $19.99）、首年 $139.99（原 $199.99）；仅新订阅用户首个计费周期 7 折，首期后按原价自动续费</dd></div>
                 <div class="row"><dt>权益</dt><dd>桌面版 Word / Excel / PowerPoint / Outlook 内含 Copilot；Copilot 聊天更高用量（Premium 为 extensive 用量）；云存储 Personal 1TB / Premium 2TB</dd></div>
                 <div class="row"><dt>条件</dt><dd>已兑换过 Microsoft 365 试用者不适用；不可与其他优惠叠加；并非所有市场都有；官方未公布固定截止日，广告在架期间有效</dd></div>
               </dl>
@@ -3624,8 +3626,8 @@
         <div class="advice">
           <div class="a">
             <div class="budget">≤ ¥50 / 月</div>
-            <h3>先用首购价试</h3>
-            <p>千帆 Mini 首购 ¥4.9、百炼 Lite ¥39/月、腾讯 Hy ¥28、火山 Small 首两月 ¥9.9（活动至 2027-03-31），四家可以轮着各试一个月。长任务尽量排到 22:00 后，能吃到闲时折扣。</p>
+            <h3>先用低价试</h3>
+            <p>千帆 Mini 首购 ¥4.9、百炼 Lite ¥39/月（目录价）、腾讯 Hy ¥28（官方价）、火山 Small 首两月 ¥9.9（活动至 2027-03-31），四家可以轮着各试一个月。长任务尽量排到 22:00 后，能吃到闲时折扣。</p>
           </div>
           <div class="a">
             <div class="budget">¥50 – 300 / 月</div>

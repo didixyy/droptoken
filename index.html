@@ -2174,8 +2174,8 @@
               <div class="io"><span class="io-item"><span class="io-k">输入方式</span><span>文字、图片、视频</span></span><span class="io-item"><span class="io-k">输出方式</span><span>文字</span></span></div>
               <div class="card-foot">
                 <span class="deadline" data-deadline-text>首两月价活动至 2027-03-31</span>
-                <span class="deadline">GLM-5.4 抵扣 8 折至 2027-01-31 · 还剩 53 天</span>
-                <span class="deadline">MiniMax-M4 抵扣 8 折至 2026-12-21 · 还剩 12 天</span>
+                <span class="deadline" data-deadline-date="2027-01-31">GLM-5.4 抵扣 8 折至 2027-01-31</span>
+                <span class="deadline" data-deadline-date="2026-12-21">MiniMax-M4 抵扣 8 折至 2026-12-21</span>
                 <span class="verified">✓ 已核实 2026-12-09</span>
                 <a href="https://ark.volcengine.com/region:cn-beijing/docs/agent-plan-personal-universal-promotion" target="_blank" rel="noopener">来源：火山方舟官方活动文档 ↗</a>
                 <a href="https://ark.volcengine.com/docs/agent-plan-personal-afp-credits-billing-rules" target="_blank" rel="noopener">来源：火山方舟官方《套餐内 AFP 抵扣规则》（2026-11-26 更新）↗</a>
@@ -2540,7 +2540,8 @@
               <div class="io"><span class="io-item"><span class="io-k">输入方式</span><span>文字、图片</span></span><span class="io-item"><span class="io-k">输出方式</span><span>文字</span></span></div>
               <div class="card-foot">
                 <span class="deadline">长期价 · 无截止</span>
-                <span class="verified">✓ 已核实 2026-12-05</span>
+                <span class="deadline" data-deadline-date="2026-12-21">MiniMax-M4 8 折至 2026-12-21</span>
+                <span class="verified">✓ 已核实 2026-12-09</span>
                 <a href="https://platform.minimax.io/docs/pricing/overview" target="_blank" rel="noopener">来源：MiniMax 官方定价页 ↗</a>
               </div>
             </article>
@@ -3760,6 +3761,20 @@
               el.textContent += ' · 还剩 ' + days + ' 天';
               if (days <= 30) el.classList.add('soon');
             }
+          }
+        });
+        document.querySelectorAll('[data-deadline-date]').forEach(function (el) {
+          var parts = el.getAttribute('data-deadline-date').split('-');
+          var end = new Date(+parts[0], +parts[1] - 1, +parts[2]);
+          var days = Math.round((end - today) / 86400000);
+          if (days < 0) {
+            el.textContent += '（已结束）';
+          } else if (days === 0) {
+            el.textContent += ' · 今天最后一天';
+            el.classList.add('soon');
+          } else {
+            el.textContent += ' · 还剩 ' + days + ' 天';
+            if (days <= 30) el.classList.add('soon');
           }
         });
 

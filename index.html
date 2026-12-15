@@ -135,7 +135,7 @@
         font-size: 13.5px; color: var(--ink-3);
       }
       .meta-strip b { color: var(--ink-2); font-family: var(--font-num); font-weight: 700; }
-      .meta-strip .nobr { white-space: nowrap; }
+      .nobr { white-space: nowrap; }
       /* ---------- filters ---------- */
       .filters {
         display: flex; flex-wrap: wrap; gap: 8px;
@@ -937,10 +937,10 @@
           </a>
           <a class="deal" href="https://gemini.google/students/" target="_blank" rel="noopener">
             <span class="deal-top"><span class="deal-vendor">GOOGLE · GEMINI</span><span class="badge save">免费 1 年</span></span>
-            <span class="deal-plan">学生计划 · 免费 12 个月</span>
+            <span class="deal-plan">学生计划 · <span class="nobr">免费 12 个月</span></span>
             <span class="deal-price">$0<small>/12 个月</small></span>
             <span class="deal-sub"><s>$19.99/月</s></span>
-            <span class="deal-due">12-31 截止 · 美国 AI Pro / 美国以外 AI Plus（期满 $4.99）</span>
+            <span class="deal-due">12-31 截止 · 美国 AI Pro / 美国以外 AI Plus；期满美国 $19.99，$4.99 仅限美国以外</span>
           </a>
           <a class="deal" href="https://ark.volcengine.com/region:cn-beijing/docs/agent-plan-personal-universal-promotion" target="_blank" rel="noopener">
             <span class="deal-top"><span class="deal-vendor">火山引擎 · 方舟</span><span class="badge save">首两月价</span></span>
@@ -2303,7 +2303,7 @@
                 </tr>
                   <tr data-href="https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya">
                   <td class="plat"><span class="ch">API</span>ERNIE-Light-DT-1.0</td>
-                  <td data-l="价格">输入 / 输出价 <span class="p">官方未公布</span></td>
+                  <td data-l="价格">输入 / 输出价 <span class="p">官方未公布</span>；缓存价 ¥0.80 为已公布项</td>
                   <td class="meta" colspan="2"><span class="basis">按量</span><span class="dets"><span class="det"><b>缓存</b>¥0.80</span><span class="det"><b>夜间</b>无夜间折扣</span><span class="det"><b>上下文</b>1M tokens</span><span class="det"><b>多模态</b>官方未公布</span></span></td>
                 </tr>
                 </tbody>
@@ -2390,7 +2390,7 @@
                   <tr data-href="https://cloud.tencent.com/product/tokenhub">
                   <td class="plat"><span class="ch">API</span><span class="ch">套餐内抵扣</span>Kimi K3.1 Pro</td>
                   <td data-l="价格">输入 <span class="p">¥13</span> / 输出 <span class="p">¥68</span></td>
-                  <td class="meta" colspan="2"><span class="basis">按量 · 每 1M tokens · 腾讯官方价</span><span class="note">通用 Token Plan 套餐内限时 6.5 折（至 2026-12-15 12:00）：输入 169 积分（¥8.45）/ 输出 884 积分（¥44.2）/ 缓存命中 16.9 积分（¥0.845），每 1M tokens（刊例 260 / 1,360 / 26 积分，2026-12-05 核实）</span><span class="dets"><span class="det"><b>缓存</b>¥1.3</span><span class="det"><b>夜间</b>官方未公布</span><span class="det"><b>上下文</b>官方未公布</span><span class="det"><b>多模态</b>官方未公布</span></span></td>
+                  <td class="meta" colspan="2"><span class="basis">按量 · 每 1M tokens · 腾讯官方价</span><span class="note">通用 Token Plan 套餐内限时 6.5 折（至 2026-12-15 12:00，<b>今日 12:00 到期</b>）：输入 169 积分（¥8.45）/ 输出 884 积分（¥44.2）/ 缓存命中 16.9 积分（¥0.845），每 1M tokens（刊例 260 / 1,360 / 26 积分，2026-12-05 核实）</span><span class="dets"><span class="det"><b>缓存</b>¥1.3</span><span class="det"><b>夜间</b>官方未公布</span><span class="det"><b>上下文</b>官方未公布</span><span class="det"><b>多模态</b>官方未公布</span></span></td>
                 </tr>
                   <tr data-href="https://cloud.tencent.com/document/product/1823/133811">
                   <td class="plat"><span class="ch">API</span><span class="ch">套餐内抵扣</span>GLM-5.4</td>
@@ -3587,7 +3587,7 @@
                   <td data-l="买法">Token Plan 包月 + 按量 API</td>
                   <td data-l="代表价">Token Plan <span class="p">¥28/月起</span>；DeepSeek V4-Pro 按量 ¥12 / ¥24</td>
                   <td data-l="省钱档">按量 5 折到 2026-12-31；DeepSeek 峰谷计费</td>
-                  <td data-l="注意">一份订阅含混元、DeepSeek、GLM、Kimi、MiniMax</td>
+                  <td data-l="注意">一份订阅含混元、DeepSeek、GLM、Kimi、MiniMax；Kimi K3.1 Pro 套餐内 6.5 折限时价今日 12:00 原定截止</td>
                 </tr>
                 <tr data-href="https://cloud.baidu.com/product/codingplan.html">
                   <td class="plat">百度智能云 · 千帆</td>
@@ -3628,8 +3628,8 @@
                   <td class="plat">商汤 SenseNova · Token Plan</td>
                   <td data-l="买法">Token Plan 包月（公测免费）</td>
                   <td data-l="代表价">Free 公测档 <span class="p">$0/月</span>；Lite / Pro 付费档即将推出，官方未公布价格</td>
-                  <td data-l="省钱档">公测期间免费，含 SenseNova 6.8 Flash 与 SenseNova U1.6 Lite；官方未公布截止日</td>
-                  <td data-l="注意">付费档上线后价格以官网为准（2026-12-15 核实）</td>
+                  <td data-l="省钱档">Free 公测档 $0/月，含 SenseNova 6.8 Flash 与 SenseNova U1.6 Lite；额度：官方未公布；换算：官方未公布换算；官方未公布截止日</td>
+                  <td data-l="注意">付费档上线后价格以官网为准；<a href="https://sensenova.ai/token-plan" target="_blank" rel="noopener">官方页 ↗</a></td>
                 </tr>
                 <tr data-href="https://aws.amazon.com/bedrock/pricing/">
                   <td class="plat">AWS · Bedrock</td>
@@ -3839,6 +3839,13 @@
           // droptoken-2, whose vendor list is built the same way)
           if (v && v !== 'DeepSeek' && v !== 'Meta' && seenVendors.indexOf(v) === -1) seenVendors.push(v);
         });
+        // Cloud-only vendors have no card of their own but belong in
+        // the select, matching the 11 rows of the cloud table;
+        // picking one surfaces that table (see applyFilters).
+        var CLOUD_ONLY_VENDORS = ['商汤 SenseNova', '七牛云', '华为云', '天翼云'];
+        CLOUD_ONLY_VENDORS.forEach(function (v) {
+          if (seenVendors.indexOf(v) === -1) seenVendors.push(v);
+        });
         seenVendors.forEach(function (v) {
           var opt = document.createElement('option');
           opt.value = v;
@@ -3907,6 +3914,11 @@
               if (!show && query && secCards.length === 0) {
                 show = sec.textContent.toLowerCase().indexOf(query) !== -1;
               }
+              if (!show && sec.getAttribute('data-model') === 'cloud' &&
+                  CLOUD_ONLY_VENDORS.indexOf(vendorSelect.value) !== -1 &&
+                  (!query || sec.textContent.toLowerCase().indexOf(query) !== -1)) {
+                show = true;
+              }
             }
             sec.hidden = !show;
             if (show) anyVisible = true;
@@ -3914,7 +3926,7 @@
           emptyNote.hidden = anyVisible;
           var filtering = activeFilter !== 'all' || !!vendorSelect.value || !!query;
           searchCount.hidden = !filtering;
-          if (filtering) searchCount.textContent = '共 ' + visibleCount + ' 张卡片';
+          if (filtering) searchCount.textContent = (visibleCount === 0 && activeFilter === 'all' && CLOUD_ONLY_VENDORS.indexOf(vendorSelect.value) !== -1) ? '见云厂商表' : '共 ' + visibleCount + ' 张卡片';
         }
 
         function syncChips() {
